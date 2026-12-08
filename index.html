@@ -1,0 +1,1727 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no,email=no">
+<meta name="theme-color" content="#F3EFE6">
+<meta name="color-scheme" content="light dark">
+<title>津门识谣局 · 人社辟谣识谣手册｜先鉴定，再转发</title>
+<meta name="description" content="16 条人社领域高频消息，真假各半。逐条对标官方原文，附真相、套路拆解与可回溯出处；答完生成识谣体检报告与分享卡。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="津门识谣局 · 16 条人社消息，你敢逐条判吗">
+<meta property="og:description" content="真真假假，一条一条和官方原文对齐。附五问快筛工具与核验渠道。">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%226%22%20fill%3D%22%23B23A26%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2245%22%20font-family%3D%22KaiTi%2CSimSun%2Cserif%22%20font-size%3D%2240%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3E%E6%B4%A5%3C%2Ftext%3E%3C%2Fsvg%3E">
+<style>
+/* =========================================================
+   津门识谣局 · 设计系统
+   纸感 + 深蓝 + 朱砂印章；锐角、留白、编辑级排版
+   ========================================================= */
+
+:root{
+  --paper:#F3EFE6;
+  --paper-2:#FBF8F1;
+  --paper-3:#EDE7DA;
+  --ink:#1A2433;
+  --ink-2:#48536A;
+  --muted:#6C7488;
+  --line:#DDD5C5;
+  --line-2:#C9BFA9;
+  --navy:#15324F;
+  --navy-2:#22507B;
+  --red:#B23A26;
+  --red-2:#8F2A19;
+  --green:#17685C;
+  --gold:#A9812F;
+  --shadow-s:0 1px 2px rgba(26,36,51,.06), 0 12px 28px -22px rgba(26,36,51,.5);
+  --shadow-m:0 2px 4px rgba(26,36,51,.05), 0 30px 60px -40px rgba(26,36,51,.6);
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  --serif:"Songti SC","SimSun","Noto Serif SC","Source Han Serif SC",serif;
+  --kai:"Kaiti SC","KaiTi","STKaiti","SimSun",serif;
+  --ease:cubic-bezier(.22,.8,.28,1);
+}
+html[data-theme="dark"]{
+  --paper:#11151B;
+  --paper-2:#171C24;
+  --paper-3:#1E242E;
+  --ink:#EFE9DC;
+  --ink-2:#B7BECB;
+  --muted:#8A92A1;
+  --line:#2A313C;
+  --line-2:#3A424F;
+  --navy:#0B1A27;
+  --navy-2:#7FB2E0;
+  --red:#E27A62;
+  --red-2:#F0937D;
+  --green:#69C7B1;
+  --gold:#D3AC5B;
+  --shadow-s:0 1px 2px rgba(0,0,0,.4), 0 12px 28px -22px rgba(0,0,0,.8);
+  --shadow-m:0 2px 4px rgba(0,0,0,.35), 0 30px 60px -40px rgba(0,0,0,.9);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--sans);font-size:17px;line-height:1.85;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+img,svg{display:block;max-width:100%}
+[hidden]{display:none!important}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4,p,blockquote,figure{margin:0}
+ol,ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:1px}
+::selection{background:var(--red);color:#fff}
+
+.wrap{width:100%;max-width:1120px;margin-inline:auto;padding-inline:22px}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:fixed;left:12px;top:-60px;z-index:200;background:var(--ink);color:var(--paper);padding:10px 16px;border-radius:2px;transition:top .2s}
+.skip:focus{top:12px}
+
+/* ---------- 顶栏 ---------- */
+.masthead{
+  position:sticky;top:0;z-index:60;
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  background:color-mix(in srgb,var(--paper) 82%,transparent);
+  border-bottom:1px solid transparent;transition:border-color .3s,background .3s;
+}
+.masthead.stuck{border-bottom-color:var(--line)}
+.bar{display:flex;align-items:center;gap:18px;height:64px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.06em;white-space:nowrap}
+.brand .mark{
+  width:32px;height:32px;display:grid;place-items:center;flex:0 0 auto;
+  background:var(--red);color:#fff;font-family:var(--kai);font-size:19px;line-height:1;
+  border-radius:2px;box-shadow:0 4px 10px -6px var(--red);
+}
+.brand small{display:block;font-size:10px;letter-spacing:.28em;color:var(--muted);font-weight:600;line-height:1.4}
+.nav{display:flex;gap:2px;margin-left:auto}
+.nav a{
+  padding:8px 13px;font-size:14px;color:var(--ink-2);border-radius:2px;
+  transition:color .2s,background .2s;letter-spacing:.04em;
+}
+.nav a:hover{color:var(--ink);background:var(--paper-3)}
+.nav a.on{color:var(--red);font-weight:700}
+.tools{display:flex;gap:8px;align-items:center}
+.icon-btn{
+  width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--line);
+  border-radius:2px;color:var(--ink-2);transition:.2s;
+}
+.icon-btn:hover{border-color:var(--line-2);color:var(--ink);background:var(--paper-2)}
+.tools .cta{
+  padding:9px 20px;background:var(--ink);color:var(--paper);font-size:14px;font-weight:700;
+  border-radius:2px;letter-spacing:.08em;transition:.2s;
+}
+.tools .cta:hover{background:var(--red)}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;padding:clamp(40px,7vw,92px) 0 clamp(36px,6vw,64px);overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(680px 420px at 82% 8%,color-mix(in srgb,var(--gold) 12%,transparent),transparent 70%),
+    radial-gradient(560px 400px at 8% 30%,color-mix(in srgb,var(--navy-2) 9%,transparent),transparent 70%);
+}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.06fr .94fr;gap:clamp(28px,5vw,64px);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;font-size:12.5px;letter-spacing:.16em;
+  color:var(--red);font-weight:700;padding:6px 12px 6px 10px;border:1px solid color-mix(in srgb,var(--red) 32%,transparent);
+  border-radius:2px;background:color-mix(in srgb,var(--red) 5%,transparent);
+}
+.eyebrow i{width:6px;height:6px;background:var(--red);border-radius:50%;box-shadow:0 0 0 4px color-mix(in srgb,var(--red) 18%,transparent)}
+h1{
+  font-size:clamp(44px,7.2vw,82px);line-height:1.16;font-weight:900;
+  letter-spacing:.01em;margin:22px 0 0;
+}
+h1 .em{
+  font-family:var(--serif);font-weight:700;color:var(--red);position:relative;display:inline-block;
+  padding-bottom:.06em;
+}
+h1 .em::after{
+  content:"";position:absolute;left:-1%;right:-1%;bottom:.04em;height:.09em;
+  background:color-mix(in srgb,var(--red) 22%,transparent);
+  border-radius:1px;z-index:-1;
+}
+.hero-lede{max-width:33em;margin-top:22px;color:var(--ink-2);font-size:clamp(15.5px,1.5vw,18px);line-height:1.95}
+.hero-lede b{color:var(--ink);font-weight:700}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px;align-items:center}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:15px 30px;font-size:15.5px;font-weight:700;letter-spacing:.06em;
+  border-radius:2px;transition:transform .18s var(--ease),background .2s,color .2s,border-color .2s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--ink);color:var(--paper);box-shadow:0 16px 30px -22px var(--ink)}
+.btn-primary:hover{background:var(--red)}
+.btn-ghost{border:1px solid var(--line-2);color:var(--ink);background:transparent}
+.btn-ghost:hover{background:var(--paper-2);border-color:var(--ink)}
+.btn svg{width:16px;height:16px}
+
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(18px,4vw,44px);margin-top:44px;padding-top:26px;border-top:1px solid var(--line)}
+.hstat b{display:block;font-size:26px;line-height:1.2;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.hstat span{font-size:12.5px;color:var(--muted);letter-spacing:.1em}
+.hstat b em{font-style:normal;font-size:14px;color:var(--muted);margin-left:2px;letter-spacing:0}
+
+/* 档案堆叠 */
+.dossier{position:relative;width:100%;max-width:430px;margin-inline:auto;perspective:1000px}
+.sheet{
+  position:absolute;inset:0;border:1px solid var(--line);border-radius:2px;
+  background:var(--paper-2);box-shadow:var(--shadow-m);
+}
+.sheet.s3{transform:rotate(-7deg) translate(-16px,14px);opacity:.42;background:var(--paper-3)}
+.sheet.s2{transform:rotate(4deg) translate(14px,4px);opacity:.72}
+.sheet.s1{position:relative;inset:auto;box-shadow:0 18px 44px -28px rgba(26,36,51,.55),0 1px 0 rgba(255,255,255,.6) inset}
+.sheet.s1{padding:clamp(20px,4vw,28px);display:flex;flex-direction:column;animation:floaty 7s ease-in-out infinite}
+.sheet-top{display:flex;justify-content:space-between;align-items:center;font-size:10.5px;letter-spacing:.22em;color:var(--muted);padding-bottom:12px;border-bottom:1px solid var(--line)}
+.sheet-top b{color:var(--ink);font-weight:700}
+.sheet-kicker{font-size:11px;letter-spacing:.3em;color:var(--red);margin:16px 0 4px;font-weight:700}
+.sheet-q{font-family:var(--serif);font-size:clamp(19px,2.5vw,24px);line-height:1.62;font-weight:700;color:var(--ink);letter-spacing:.01em}
+.sheet-bottom{display:flex;align-items:flex-end;gap:16px;margin-top:auto;padding-top:20px}
+.sheet-btns{display:flex;gap:8px;flex:1}
+.sheet-btns i{flex:1;text-align:center;font-style:normal;font-size:12px;padding:9px 0;border:1px solid var(--line-2);border-radius:2px;color:var(--ink-2);letter-spacing:.06em}
+.sheet-btns i:last-child{border-color:color-mix(in srgb,var(--red) 34%,transparent);color:var(--red)}
+.sheet-tag{flex:0 0 auto;transform:translate(4px,14px)}
+.sheet-checks{margin-top:18px;display:grid;gap:7px}
+.sheet-checks li{display:flex;align-items:center;gap:9px;font-size:11px;letter-spacing:.06em;color:var(--muted)}
+.sheet-checks li::before{content:"";width:10px;height:10px;border:1px dashed var(--line-2);border-radius:1px;flex:0 0 auto}
+.seal{
+  width:clamp(78px,11vw,96px);aspect-ratio:1;display:grid;place-items:center;
+  color:var(--red);border:3px solid currentColor;border-radius:50%;
+  font-family:var(--kai);font-size:clamp(24px,3.4vw,30px);line-height:1;letter-spacing:0;
+  transform:rotate(-13deg);position:relative;
+  background:color-mix(in srgb,var(--paper-2) 72%,transparent);
+  box-shadow:0 0 0 1px color-mix(in srgb,var(--red) 25%,transparent) inset;
+}
+.seal::before{content:"";position:absolute;inset:5px;border:1px solid currentColor;border-radius:50%;opacity:.5}
+.seal.real{color:var(--green)}
+.seal.small{width:52px;font-size:15px;border-width:2px}
+.chip{
+  position:absolute;background:var(--paper-2);border:1px solid var(--line);border-radius:2px;
+  padding:6px 11px;font-size:11.5px;letter-spacing:.1em;color:var(--ink-2);
+  box-shadow:var(--shadow-s);white-space:nowrap;
+}
+.chip b{color:var(--red);font-weight:700;margin-right:4px}
+.chip.c1{left:-16px;top:-16px}
+.chip.c2{right:-16px;top:-16px}
+.chip.c3{left:-16px;bottom:-16px}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.scroll-cue{display:flex;align-items:center;gap:10px;margin-top:48px;font-size:12px;letter-spacing:.24em;color:var(--muted)}
+.scroll-cue svg{width:14px;height:14px;animation:bob 2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+
+/* ---------- 话术滚动条 ---------- */
+.ticker{border-block:1px solid var(--line);background:var(--paper-2);overflow:hidden;position:relative}
+.ticker::before,.ticker::after{content:"";position:absolute;top:0;bottom:0;width:80px;z-index:2;pointer-events:none}
+.ticker::before{left:0;background:linear-gradient(90deg,var(--paper-2),transparent)}
+.ticker::after{right:0;background:linear-gradient(270deg,var(--paper-2),transparent)}
+.ticker-track{display:flex;width:max-content;animation:marquee 48s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker-row{display:flex;align-items:center;gap:34px;padding:13px 17px}
+.ticker-row i{font-style:normal;font-size:13px;letter-spacing:.08em;color:var(--ink-2);white-space:nowrap;display:inline-flex;align-items:center;gap:9px}
+.ticker-row i::before{content:"";width:5px;height:5px;background:var(--red);border-radius:50%;opacity:.7}
+.ticker-row i.u{color:var(--red);font-weight:700}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* ---------- 通用章节 ---------- */
+.sec{padding:clamp(64px,9vw,116px) 0 0}
+.sec-head{position:relative;margin-bottom:clamp(26px,4vw,42px)}
+.idx{
+  font-family:var(--serif);font-size:clamp(60px,9vw,104px);line-height:.8;font-weight:700;
+  color:transparent;-webkit-text-stroke:1px var(--line-2);position:absolute;right:0;top:-.22em;
+  letter-spacing:-.02em;pointer-events:none;user-select:none;
+}
+.kicker{display:flex;align-items:center;gap:10px;font-size:11.5px;letter-spacing:.26em;color:var(--muted);font-weight:700}
+.kicker::before{content:"";width:26px;height:1px;background:var(--red)}
+h2{font-size:clamp(28px,4.2vw,44px);line-height:1.32;font-weight:800;letter-spacing:.01em;margin-top:12px}
+h2 em{font-style:normal;font-family:var(--serif);color:var(--red)}
+.lead{max-width:44em;margin-top:14px;color:var(--ink-2);font-size:15.5px;line-height:1.95}
+
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- 鉴定台 ---------- */
+.quiz-shell{border:1px solid var(--line);background:var(--paper-2);border-radius:3px;box-shadow:var(--shadow-s);overflow:hidden}
+.quiz-bar{display:flex;align-items:center;gap:clamp(12px,3vw,32px);padding:14px 20px;border-bottom:1px solid var(--line);background:var(--paper-3)}
+.qstat{display:flex;align-items:baseline;gap:6px}
+.qstat b{font-size:21px;font-variant-numeric:tabular-nums;letter-spacing:-.02em;line-height:1}
+.qstat span{font-size:11.5px;color:var(--muted);letter-spacing:.08em}
+.qstat.streak b{color:var(--gold)}
+.qstat.streak.hot b{color:var(--red)}
+.quiz-bar .spacer{margin-left:auto}
+.mini-btn{font-size:12.5px;letter-spacing:.08em;color:var(--ink-2);border:1px solid var(--line-2);padding:7px 13px;border-radius:2px;transition:.2s;white-space:nowrap}
+.mini-btn:hover{background:var(--paper-2);color:var(--ink);border-color:var(--ink)}
+.rail{display:flex;gap:4px;padding:12px 20px;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail .tick{
+  flex:1 1 0;min-width:12px;height:16px;background:var(--paper-3);border-radius:1px;position:relative;
+  transition:background .3s,transform .3s;cursor:pointer;border:1px solid transparent;
+}
+.rail .tick:hover{transform:scaleY(1.15);border-color:var(--line-2)}
+.rail .tick.ok{background:var(--navy)}
+.rail .tick.bad{background:var(--red)}
+.rail .tick.mid{background:var(--gold)}
+.rail .tick.now{box-shadow:0 0 0 2px var(--paper-2),0 0 0 3px var(--ink)}
+
+.case{padding:clamp(24px,4.4vw,40px);position:relative}
+.case-meta{display:flex;align-items:center;gap:10px;font-size:11.5px;letter-spacing:.14em;color:var(--muted);margin-bottom:20px;flex-wrap:wrap}
+.case-cat{background:var(--navy);color:#F5F1E8;padding:4px 11px;border-radius:2px;letter-spacing:.14em;font-weight:700}
+html[data-theme="dark"] .case-cat{background:#27435C;color:#F5F1E8}
+.case-tag{color:var(--red);border:1px solid color-mix(in srgb,var(--red) 30%,transparent);padding:3px 9px;border-radius:2px;letter-spacing:.1em;font-size:11px}
+.case-no{margin-left:auto;font-variant-numeric:tabular-nums;letter-spacing:.1em}
+.case-q{
+  font-size:clamp(21px,3vw,31px);line-height:1.6;font-weight:800;letter-spacing:.01em;
+  font-family:var(--serif);max-width:27em;transition:opacity .3s;
+  border-left:2px solid color-mix(in srgb,var(--red) 55%,transparent);
+  padding-left:clamp(14px,2.2vw,24px);
+}
+.case-ask{margin-top:22px;font-size:13px;letter-spacing:.18em;color:var(--muted)}
+.verdicts{display:grid;grid-template-columns:1fr 1fr .9fr;gap:10px;margin-top:14px}
+.v{
+  position:relative;border:1px solid var(--line-2);background:transparent;border-radius:2px;
+  padding:16px 10px;font-size:15px;font-weight:700;letter-spacing:.06em;color:var(--ink);
+  transition:.2s var(--ease);display:flex;align-items:center;justify-content:center;gap:8px;
+}
+.v kbd{font:inherit;font-size:10px;opacity:.45;border:1px solid currentColor;border-radius:2px;padding:1px 4px;line-height:1.3}
+.v:hover{border-color:var(--ink);background:var(--paper-3)}
+.v[data-v="fake"]:hover{border-color:var(--red);color:var(--red);background:color-mix(in srgb,var(--red) 6%,transparent)}
+.v[data-v="unsure"]{border-style:dashed;color:var(--muted);font-weight:600}
+.v[data-v="unsure"]:hover{color:var(--ink);border-color:var(--ink);border-style:dashed}
+.verdicts.locked{pointer-events:none}
+.verdicts.locked .v{opacity:.45}
+.verdicts.locked .v.chosen{opacity:1;border-color:var(--ink);background:var(--paper-3);font-weight:800;border-style:solid}
+.verdicts.locked .v.truth{opacity:1;border-color:var(--green);color:var(--green);border-style:solid}
+.verdicts.locked .v.truth.chosen{background:color-mix(in srgb,var(--green) 10%,transparent)}
+.verdicts.locked .v.truth::before{content:"✓";font-size:12px;font-weight:800;margin-right:2px}
+.verdicts.locked .v.chosen:not(.truth){border-color:var(--red);color:var(--red)}
+.verdicts.locked .v.chosen:not(.truth)::before{content:"✕";font-size:12px;font-weight:800;margin-right:2px}
+
+.reveal-wrap{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s var(--ease);margin-top:0}
+.reveal-wrap.open{grid-template-rows:1fr;margin-top:26px}
+.reveal-inner{overflow:hidden;min-height:0}
+.verdict-box{border-top:1px solid var(--line);padding-top:22px;position:relative}
+.verdict-line{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:800;letter-spacing:.08em;padding:5px 13px;border-radius:2px;margin-bottom:16px}
+.verdict-line.right{background:color-mix(in srgb,var(--green) 12%,transparent);color:var(--green)}
+.verdict-line.wrong{background:color-mix(in srgb,var(--red) 12%,transparent);color:var(--red)}
+.verdict-line.mid{background:color-mix(in srgb,var(--gold) 16%,transparent);color:var(--gold)}
+.stamp{
+  position:absolute;right:0;top:-6px;transform:rotate(-12deg) scale(1.6);opacity:0;
+  transition:transform .5s cubic-bezier(.2,1.4,.35,1),opacity .35s;
+  pointer-events:none;
+}
+.stamp.on{transform:rotate(-12deg) scale(1);opacity:.92}
+.tri{display:grid;gap:18px;margin:20px 0 0}
+.tri-item{display:grid;grid-template-columns:76px 1fr;gap:16px;align-items:start}
+.tri-k{font-size:11.5px;letter-spacing:.16em;color:var(--muted);font-weight:700;padding-top:3px;border-top:1px solid var(--line);padding-top:8px}
+.tri-item p{font-size:15px;line-height:1.95;color:var(--ink-2);max-width:46em}
+.tri-item p b{color:var(--ink)}
+.src{margin-top:22px;padding:14px 16px;background:var(--paper-3);border-radius:2px;font-size:12.5px;line-height:1.9;color:var(--ink-2)}
+.src .src-k{letter-spacing:.18em;color:var(--muted);font-size:10.5px;display:block;margin-bottom:4px}
+.src a{color:var(--red);font-weight:700;text-decoration:underline;text-underline-offset:3px;margin-left:6px}
+.src a:hover{color:var(--red-2)}
+.case-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:22px}
+.case-nav .btn{padding:12px 22px;font-size:14px}
+.case-nav .hint{font-size:12px;color:var(--muted);letter-spacing:.06em}
+
+/* ---------- 报告 ---------- */
+.report{border:1px solid var(--line);background:var(--paper-2);border-radius:3px;box-shadow:var(--shadow-s);overflow:hidden}
+.report-lock{padding:clamp(26px,4vw,40px);text-align:center;border-bottom:1px solid var(--line)}
+.report-lock .lock-ico{width:46px;height:46px;margin:0 auto 14px;color:var(--line-2)}
+.report-lock h3{font-size:20px;font-weight:800}
+.report-lock p{margin-top:6px;color:var(--muted);font-size:14px}
+.report-body{display:grid;grid-template-columns:.85fr 1.15fr;gap:0}
+.report-left{padding:clamp(22px,4vw,38px);border-right:1px solid var(--line);text-align:center}
+.dial{position:relative;width:190px;height:190px;margin:6px auto 10px}
+.dial svg{transform:rotate(-90deg)}
+.dial .val{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.dial .val b{font-size:46px;line-height:1;font-weight:900;font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.dial .val b i{font-style:normal;font-size:18px;color:var(--muted);margin-left:2px}
+.dial .val span{font-size:10.5px;letter-spacing:.24em;color:var(--muted);margin-top:8px}
+.score-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
+.score-grid div b{display:block;font-size:20px;font-variant-numeric:tabular-nums;line-height:1.3}
+.score-grid div span{font-size:11px;color:var(--muted);letter-spacing:.06em}
+.score-grid .ok b{color:var(--navy)} .score-grid .no b{color:var(--red)} .score-grid .mid b{color:var(--gold)}
+.report-right{padding:clamp(22px,4vw,38px)}
+.report-right h3{font-size:13px;letter-spacing:.2em;color:var(--muted);font-weight:700;margin-bottom:16px}
+.cat-row{display:grid;grid-template-columns:52px 1fr 58px;align-items:center;gap:12px;margin-bottom:13px;font-size:13.5px}
+.cat-row span:first-child{color:var(--ink-2);letter-spacing:.1em}
+.pbar{height:7px;background:var(--paper-3);border-radius:1px;overflow:hidden}
+.pbar i{display:block;height:100%;width:0;background:var(--navy);transition:width .9s var(--ease)}
+.pbar i.warn{background:var(--red)}
+.cat-row em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;color:var(--ink-2);font-size:12.5px}
+.diagnosis{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-2);line-height:1.9}
+.diagnosis b{color:var(--red)}
+.missed{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.missed button{font-size:11.5px;border:1px solid var(--line-2);padding:4px 9px;border-radius:2px;color:var(--ink-2);transition:.2s}
+.missed button:hover{border-color:var(--red);color:var(--red)}
+.report-foot{display:flex;flex-wrap:wrap;gap:10px;padding:18px 22px;border-top:1px solid var(--line);background:var(--paper-3);align-items:center}
+.report-foot .spacer{margin-left:auto}
+.share-status{font-size:12px;color:var(--green);margin-top:10px;min-height:1.3em;width:100%}
+
+/* 分享卡 */
+.share-card-wrap{display:none}
+.share-card-wrap.on{display:block}
+#shareCanvas{width:100%;max-width:320px;margin:0 auto;border:1px solid var(--line);border-radius:2px;box-shadow:var(--shadow-m);display:block}
+
+/* ---------- 五问快筛 ---------- */
+.screen-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(20px,4vw,40px);align-items:start}
+.q-list{counter-reset:q}
+.q-item{padding:20px 0;border-top:1px solid var(--line)}
+.q-item:first-child{border-top:0;padding-top:0}
+.q-item h4{font-size:15.5px;font-weight:800;margin-bottom:12px;display:flex;gap:10px;align-items:baseline}
+.q-item h4 i{font-style:normal;font-family:var(--serif);color:var(--red);font-size:13px;letter-spacing:.06em;flex:0 0 auto}
+.opts{display:grid;gap:6px}
+@media(min-width:901px){.opts{grid-template-columns:1fr 1fr;gap:6px 8px}}
+.opt{display:flex;align-items:flex-start;gap:10px;font-size:14px;color:var(--ink-2);padding:9px 12px;border:1px solid transparent;border-radius:2px;cursor:pointer;transition:.18s;line-height:1.65}
+.opt:hover{background:var(--paper-3)}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt .dot{flex:0 0 auto;width:13px;height:13px;border:1px solid var(--line-2);border-radius:50%;margin-top:5px;display:grid;place-items:center;transition:.2s}
+.opt .dot::after{content:"";width:5px;height:5px;border-radius:50%;background:transparent;transition:.2s}
+.opt:has(input:checked){background:var(--paper-3);border-color:transparent;color:var(--ink);font-weight:700;box-shadow:inset 2px 0 0 var(--red)}
+.opt:has(input:checked) .dot{border-color:var(--red)}
+.opt:has(input:checked) .dot::after{background:var(--red)}
+.opt:has(input:focus-visible){outline:2px solid var(--red);outline-offset:1px}
+
+.gauge-box{position:sticky;top:88px;border:1px solid var(--line);background:var(--paper-2);border-radius:3px;padding:26px 22px;box-shadow:var(--shadow-s);text-align:center}
+.gauge{width:100%;max-width:220px;margin:0 auto}
+.gauge-val{font-size:40px;font-weight:900;font-variant-numeric:tabular-nums;line-height:1;letter-spacing:-.02em;margin-top:-24px}
+.gauge-val i{font-style:normal;font-size:16px;color:var(--muted)}
+.gauge-level{font-size:13px;letter-spacing:.2em;font-weight:800;margin-top:8px}
+.gauge-level.low{color:var(--green)} .gauge-level.mid{color:var(--gold)} .gauge-level.high{color:var(--red)} .gauge-level.max{color:var(--red-2)}
+.gauge-advice{font-size:13px;color:var(--ink-2);line-height:1.9;margin-top:14px;text-align:left;border-top:1px solid var(--line);padding-top:14px}
+.gauge-advice li{position:relative;padding-left:16px;margin-bottom:7px}
+.gauge-advice li::before{content:"";position:absolute;left:0;top:.72em;width:5px;height:5px;background:var(--red);border-radius:50%}
+.gauge-advice li:last-child{margin-bottom:0}
+.gauge-reset{font-size:12px;color:var(--muted);text-decoration:underline;margin-top:16px}
+
+/* ---------- 数字 ---------- */
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.fact{background:var(--paper-2);padding:clamp(18px,3vw,28px);transition:background .25s}
+.fact:hover{background:var(--paper-3)}
+.fact b{display:flex;align-items:baseline;gap:4px;font-size:clamp(30px,4.4vw,42px);line-height:1;font-weight:900;letter-spacing:-.03em;font-variant-numeric:tabular-nums;color:var(--ink)}
+.fact b i{font-style:normal;font-size:13px;font-weight:700;color:var(--red);letter-spacing:.06em}
+.fact h4{font-size:13.5px;font-weight:700;margin-top:12px;color:var(--ink)}
+.fact p{font-size:12px;color:var(--muted);line-height:1.8;margin-top:4px}
+
+.timeline{margin-top:26px;border:1px solid var(--line);background:var(--paper-2);border-radius:3px;padding:clamp(18px,3vw,28px)}
+.timeline h4{font-size:13px;letter-spacing:.18em;color:var(--muted);font-weight:700;margin-bottom:20px}
+.tl-bars{display:flex;align-items:flex-end;gap:3px;height:120px}
+.tl-bars i{flex:1;background:var(--paper-3);border-radius:1px 1px 0 0;position:relative;transition:background .3s}
+.tl-bars i.base{background:var(--line-2)}
+.tl-bars i.hot{background:var(--red)}
+.tl-bars i:hover{background:var(--ink)}
+.tl-scale{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:10px;font-variant-numeric:tabular-nums;letter-spacing:.06em}
+.tl-note{font-size:12px;color:var(--muted);line-height:1.9;margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}
+
+/* ---------- 渠道 ---------- */
+.channels{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.channel{display:flex;align-items:center;gap:14px;padding:18px 20px;background:var(--paper-2);transition:background .2s;position:relative}
+.channel:hover{background:var(--paper-3)}
+.channel .ico{
+  flex:0 0 40px;height:40px;display:grid;place-items:center;border:1px solid var(--line-2);
+  font-family:var(--kai);font-size:17px;color:var(--red);border-radius:2px;
+}
+.channel .txt strong{display:block;font-size:14.5px;font-weight:700}
+.channel .txt span{font-size:11.5px;color:var(--muted);letter-spacing:.04em}
+.channel .go{margin-left:auto;color:var(--muted);transition:transform .2s,color .2s}
+.channel:hover .go{color:var(--ink);transform:translate(2px,-2px)}
+.channel .go svg{width:14px;height:14px}
+.notice{
+  margin-top:18px;padding:16px 18px;border-left:2px solid var(--gold);
+  background:color-mix(in srgb,var(--gold) 8%,transparent);font-size:12.5px;line-height:1.95;color:var(--ink-2);
+}
+.report-cta{
+  margin-top:18px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;
+  border:1px solid var(--line-2);background:var(--ink);color:var(--paper);
+  border-radius:3px;padding:24px 26px;position:relative;overflow:hidden;
+}
+html[data-theme="dark"] .report-cta{background:var(--paper-3);color:var(--ink)}
+.report-cta h3{font-size:19px;font-weight:800;letter-spacing:.02em}
+.report-cta p{font-size:13px;opacity:.72;margin-top:2px}
+.report-cta .btn{margin-left:auto;background:var(--paper);color:var(--ink);border-radius:2px;padding:12px 22px;font-size:14px}
+.report-cta .btn:hover{background:var(--red);color:#fff}
+
+/* ---------- 页脚 ---------- */
+footer{margin-top:clamp(64px,9vw,110px);border-top:1px solid var(--line);background:var(--paper-2)}
+.foot-main{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(28px,5vw,60px);padding:clamp(40px,6vw,64px) 0}
+.slogan{font-family:var(--serif);font-size:clamp(26px,4vw,38px);line-height:1.5;font-weight:700;letter-spacing:.02em}
+.slogan em{font-style:normal;color:var(--red)}
+.foot-theme{margin-top:14px;font-size:12.5px;letter-spacing:.2em;color:var(--muted)}
+.ai-label{display:inline-flex;align-items:center;gap:8px;margin-top:20px;font-size:11.5px;letter-spacing:.08em;color:var(--gold);border:1px solid color-mix(in srgb,var(--gold) 40%,transparent);padding:5px 11px;border-radius:2px}
+.colophon{font-size:12px;line-height:2;color:var(--muted)}
+.colophon b{color:var(--ink-2);font-weight:700;display:block;font-size:11px;letter-spacing:.16em;margin:14px 0 4px}
+.colophon b:first-child{margin-top:0}
+.foot-bar{border-top:1px solid var(--line);padding:16px 0;display:flex;gap:16px;flex-wrap:wrap;align-items:center;font-size:11.5px;color:var(--muted);letter-spacing:.04em}
+.foot-bar .spacer{margin-left:auto}
+.foot-bar button{text-decoration:underline;font-size:11.5px}
+.foot-bar button:hover{color:var(--red)}
+
+/* ---------- 浮动 ---------- */
+.fab{
+  position:fixed;right:22px;bottom:22px;z-index:55;display:flex;align-items:center;gap:9px;
+  background:var(--ink);color:var(--paper);padding:12px 18px;border-radius:2px;font-size:13px;font-weight:700;
+  box-shadow:0 18px 40px -20px rgba(0,0,0,.6);opacity:0;transform:translateY(12px);pointer-events:none;
+  transition:.35s var(--ease);letter-spacing:.06em;
+}
+.fab.show{opacity:1;transform:none;pointer-events:auto}
+.fab:hover{background:var(--red)}
+.fab svg{width:15px;height:15px}
+.toast{
+  position:fixed;left:50%;top:80px;transform:translate(-50%,-14px);z-index:200;
+  background:var(--ink);color:var(--paper);padding:10px 20px;border-radius:2px;font-size:13.5px;font-weight:600;
+  opacity:0;pointer-events:none;transition:.28s var(--ease);box-shadow:var(--shadow-m);white-space:nowrap;
+}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+
+/* ---------- 使用说明弹窗 ---------- */
+dialog#intro{
+  border:1px solid var(--line);background:var(--paper-2);padding:0;border-radius:3px;
+  max-width:480px;width:calc(100% - 28px);box-shadow:0 40px 100px -40px rgba(0,0,0,.65);
+  color:var(--ink);margin:auto;
+}
+dialog#intro::backdrop{background:rgba(16,22,30,.55);backdrop-filter:blur(3px)}
+.intro-in{padding:clamp(22px,4vw,34px)}
+.intro-top{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.intro-top .mark{width:30px;height:30px;display:grid;place-items:center;background:var(--red);color:#fff;font-family:var(--kai);font-size:18px;border-radius:2px}
+.intro-k{font-size:11px;letter-spacing:.22em;color:var(--muted);font-weight:700}
+dialog#intro h2{font-size:clamp(24px,3.4vw,30px);line-height:1.4;font-weight:800;margin:0 0 20px}
+.intro-steps{display:grid;gap:16px;margin-bottom:24px}
+.intro-steps li{display:grid;grid-template-columns:34px 1fr;gap:12px}
+.intro-steps b{font-family:var(--serif);font-size:13px;color:var(--red);letter-spacing:.06em;padding-top:4px}
+.intro-steps strong{display:block;font-size:14.5px;font-weight:800;margin-bottom:2px}
+.intro-steps p{font-size:13px;color:var(--ink-2);line-height:1.85}
+.intro-actions{display:flex;gap:10px;flex-wrap:wrap}
+.intro-actions .btn{padding:12px 22px;font-size:14px}
+
+/* ---------- 响应式 ---------- */
+@media(min-width:901px) and (max-height:830px){
+  .hero{padding-top:40px;padding-bottom:20px}
+  h1{font-size:clamp(40px,5.7vw,64px)}
+  .hero-lede{margin-top:16px;font-size:16px}
+  .hero-actions{margin-top:22px}
+  .hero-stats{margin-top:26px;padding-top:18px}
+  .scroll-cue{margin-top:22px}
+  .dossier{max-width:360px}
+}
+@media(max-width:900px){
+  .hero .wrap{grid-template-columns:1fr}
+  .dossier{max-width:340px;margin-top:14px}
+  .chip{display:none}
+  .report-body{grid-template-columns:1fr}
+  .report-left{border-right:0;border-bottom:1px solid var(--line)}
+  .screen-grid{grid-template-columns:1fr}
+  .gauge-box{position:static}
+  .facts{grid-template-columns:repeat(2,1fr)}
+  .nav{display:none}
+  .foot-main{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  body{font-size:16px;line-height:1.8}
+  .wrap{padding-inline:18px}
+  .bar{height:58px;gap:10px}
+  .brand small{display:none}
+  .tools .cta{display:none}
+  .hero{padding-top:26px}
+  h1{font-size:clamp(38px,11vw,54px);margin-top:18px}
+  .hero-lede{margin-top:18px}
+  .hero-actions{margin-top:24px}
+  .btn{padding:14px 24px;font-size:15px}
+  .hero-stats{gap:20px 28px;margin-top:32px;padding-top:20px}
+  .hstat b{font-size:22px}
+  .dossier{max-width:280px;margin-top:24px}
+  .sheet-tag{right:-10px;bottom:-24px}
+  .seal{width:74px;font-size:22px}
+  .sheet-checks{margin-top:14px;gap:5px}
+  .sheet-q{font-size:18px}
+  .channels{grid-template-columns:1fr}
+  .verdicts{grid-template-columns:1fr 1fr}
+  .verdicts .v[data-v="unsure"]{grid-column:1 / -1;padding:12px}
+  .case{padding:20px 18px}
+  .quiz-bar{padding:12px 16px;gap:14px;flex-wrap:wrap}
+  .rail{padding:10px 16px}
+  .qstat b{font-size:18px}
+  .quiz-bar .spacer{margin-left:0}
+  .quiz-bar .mini-btn{margin-left:auto}
+  .case-nav .hint{display:none}
+  .case-nav .btn{white-space:nowrap;padding:12px 18px}
+  .tri-item{grid-template-columns:1fr;gap:2px}
+  .tri-k{border-top:0;padding-top:0;color:var(--red)}
+  .stamp{width:64px;top:-2px}
+  .idx{display:none}
+  .fab{right:14px;bottom:14px;padding:11px 15px}
+  .tl-bars{height:96px}
+  .report-cta{padding:20px}
+  .report-cta .btn{margin-left:0;width:100%}
+  .foot-bar .spacer{margin-left:0;width:100%}
+}
+@media(max-width:380px){
+  .verdicts{grid-template-columns:1fr}
+  .verdicts .v[data-v="unsure"]{grid-column:auto}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+}
+@media print{
+  .masthead,.fab,.ticker,.hero-art,.skip,.toast{display:none!important}
+  body{background:#fff;color:#000}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#quiz">跳到鉴定台</a>
+
+<header class="masthead" id="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="津门识谣局，回到顶部">
+      <span class="mark">津</span>
+      <span>津门识谣局<small>RUMOR CHECK / TIANJIN</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="章节导航">
+      <a href="#quiz">鉴定台</a>
+      <a href="#report">体检报告</a>
+      <a href="#screener">五问快筛</a>
+      <a href="#facts">数字速查</a>
+      <a href="#channels">核验渠道</a>
+    </nav>
+    <div class="tools">
+      <button class="icon-btn" id="themeBtn" aria-label="切换深色模式" aria-pressed="false">
+        <svg id="themeIcon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+      </button>
+      <a class="cta" href="#quiz">开始鉴定</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i>天津市网络辟谣 · 人社领域</span>
+        <h1>别急着转<br><span class="em">先看证据</span></h1>
+        <p class="hero-lede">
+          16 条关于社保、养老、医保、求职的“重磅消息”，<b>真假各半</b>。
+          一条一条和官方原文对齐，答完给你一份识谣体检报告——顺手把套路认全。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#quiz">
+            开始鉴定
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#screener">先做五问快筛</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hstat"><b>16</b><span>条样本</span></div>
+          <div class="hstat"><b>8·8</b><span>真假各半</span></div>
+          <div class="hstat"><b>4</b><span>个领域</span></div>
+          <div class="hstat"><b>16<em>处</em></b><span>可回溯出处</span></div>
+        </div>
+        <a class="scroll-cue" href="#quiz">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6"/></svg>
+          向 下 滑 动
+        </a>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="dossier">
+          <div class="sheet s3"></div>
+          <div class="sheet s2"></div>
+          <div class="sheet s1">
+            <div class="sheet-top"><span>人社辟谣 · 样本档案</span><b>NO. TJ-2601</b></div>
+            <div class="sheet-kicker">待 鉴 定</div>
+            <p class="sheet-q">医保卡里的钱年底会清零，<br>得赶在 12 月 31 日前花完？</p>
+            <ul class="sheet-checks"><li>发布机构是否可查</li><li>发布日期是否写明</li><li>原文链接是否可点</li></ul>
+            <div class="sheet-bottom">
+              <div class="sheet-btns"><i>真的</i><i>谣言</i></div>
+              <div class="sheet-tag"><div class="seal">待核</div></div>
+            </div>
+          </div>
+          <span class="chip c1"><b>机构</b>天津医保局</span>
+          <span class="chip c2"><b>日期</b>2020-12-01</span>
+          <span class="chip c3"><b>文号</b>可回溯</span>
+                  </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 话术滚动 ============ -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track" id="tickerTrack">
+      <div class="ticker-row">
+        <i class="u">最后一天</i><i>内部名额</i><i class="u">不转就亏</i><i>点击领取</i><i>限时补贴</i><i class="u">权威人士透露</i><i>马上删</i><i>先交定金</i><i class="u">全市统一</i><i>截止今晚</i><i>只要三步</i><i class="u">别再交冤枉钱</i>
+      </div>
+      <div class="ticker-row">
+        <i class="u">最后一天</i><i>内部名额</i><i class="u">不转就亏</i><i>点击领取</i><i>限时补贴</i><i class="u">权威人士透露</i><i>马上删</i><i>先交定金</i><i class="u">全市统一</i><i>截止今晚</i><i>只要三步</i><i class="u">别再交冤枉钱</i>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ 01 鉴定台 ============ -->
+  <section class="sec" id="quiz">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="idx">01</span>
+        <div class="kicker">鉴定台</div>
+        <h2>一条一条过，<em>别凭感觉</em></h2>
+        <p class="lead">每题三个选项：真的、谣言、我不确定。不确定也算一种诚实的答案——它会进入报告，提醒你哪类消息最容易让你犹豫。</p>
+      </div>
+
+      <div class="quiz-shell reveal">
+        <div class="quiz-bar">
+          <div class="qstat"><b id="stDone">00</b><span>/ 16 已鉴定</span></div>
+          <div class="qstat"><b id="stRight">00</b><span>判断正确</span></div>
+          <div class="qstat streak" id="streakWrap"><b id="stStreak">0</b><span>连续答对</span></div>
+          <div class="spacer"></div>
+          <button class="mini-btn" id="jumpReport" type="button">查看报告</button>
+        </div>
+
+        <div class="rail" id="rail" role="group" aria-label="题目进度，可点击跳题"></div>
+
+        <article class="case" id="caseCard">
+          <div class="case-meta">
+            <span class="case-cat" id="cCat">医保</span>
+            <span class="case-tag" id="cTag" hidden></span>
+            <span class="case-no" id="cNo">01 / 16</span>
+          </div>
+          <blockquote class="case-q" id="cQ"></blockquote>
+          <div class="case-ask" id="cAsk">这条消息，你怎么判？</div>
+          <div class="verdicts" id="verdicts">
+            <button class="v" type="button" data-v="real">是真的 <kbd>1</kbd></button>
+            <button class="v" type="button" data-v="fake">是谣言 <kbd>2</kbd></button>
+            <button class="v" type="button" data-v="unsure">我不确定 <kbd>3</kbd></button>
+          </div>
+
+          <div class="reveal-wrap" id="revealWrap">
+            <div class="reveal-inner">
+              <div class="verdict-box">
+                <div class="stamp" id="stamp"><div class="seal" id="seal">谣言</div></div>
+                <div class="verdict-line" id="vLine" role="status" aria-live="polite"></div>
+                <div class="tri">
+                  <div class="tri-item"><span class="tri-k">真相</span><p id="tTruth"></p></div>
+                  <div class="tri-item"><span class="tri-k">为什么会信</span><p id="tTrap"></p></div>
+                  <div class="tri-item"><span class="tri-k">一眼识破</span><p id="tTell"></p></div>
+                </div>
+                <div class="src"><span class="src-k">出 处</span><span id="tSrc"></span></div>
+                <div class="case-nav">
+                  <button class="btn btn-ghost" id="prevBtn" type="button">上一题</button>
+                  <span class="hint" id="navHint">← → 键也可以翻</span>
+                  <button class="btn btn-primary" id="nextBtn" type="button">下一题</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 02 报告 ============ -->
+  <section class="sec" id="report">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="idx">02</span>
+        <div class="kicker">体检报告</div>
+        <h2>你的识谣<em>体检单</em></h2>
+        <p class="lead">答对率只说明一半，真正有用的是：你在哪一类消息上最容易松口，又是被哪一种套路带偏的。</p>
+      </div>
+
+      <div class="report reveal">
+        <div class="report-lock" id="reportLock">
+          <svg class="lock-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="1.5"/><path d="M8 10V7a4 4 0 018 0v3"/></svg>
+          <h3>报告还没生成</h3>
+          <p>先鉴定第一题，这里就会开始记录你的判断。</p>
+        </div>
+
+        <div class="report-body" id="reportBody" hidden>
+          <div class="report-left">
+            <div class="dial">
+              <svg viewBox="0 0 190 190" width="190" height="190" aria-hidden="true">
+                <circle cx="95" cy="95" r="80" fill="none" stroke="var(--paper-3)" stroke-width="8"/>
+                <circle id="dialArc" cx="95" cy="95" r="80" fill="none" stroke="var(--navy-2)" stroke-width="8"
+                        stroke-linecap="round" stroke-dasharray="502.65" stroke-dashoffset="502.65"
+                        style="transition:stroke-dashoffset 1s cubic-bezier(.22,.8,.28,1),stroke .4s"/>
+              </svg>
+              <div class="val"><b id="dialVal">0<i>%</i></b><span>判 断 正 确 率</span></div>
+            </div>
+            <div class="score-grid">
+              <div class="ok"><b id="sgRight">0</b><span>判断正确</span></div>
+              <div class="no"><b id="sgWrong">0</b><span>判断有误</span></div>
+              <div class="mid"><b id="sgUnsure">0</b><span>存疑</span></div>
+            </div>
+          </div>
+
+          <div class="report-right">
+            <h3>四 类 表 现</h3>
+            <div id="catBars"></div>
+            <div class="diagnosis" id="diagnosis"></div>
+            <div class="missed" id="missedList"></div>
+          </div>
+        </div>
+
+        <div class="report-foot" id="reportFoot" hidden>
+          <button class="btn btn-primary" id="shareBtn" type="button">生成分享卡</button>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制成绩</button>
+          <span class="spacer"></span>
+          <button class="btn btn-ghost" id="againBtn" type="button">重新鉴定</button>
+          <div class="share-status" id="shareStatus" role="status" aria-live="polite"></div>
+        </div>
+        <div class="share-card-wrap" id="shareWrap">
+          <canvas id="shareCanvas" width="1080" height="1400" aria-label="识谣成绩分享卡"></canvas>
+          <p class="lead" style="text-align:center;font-size:12.5px;margin-top:10px">长按图片保存，或点下方按钮下载</p>
+          <p style="text-align:center"><button class="mini-btn" id="dlShareBtn" type="button">下载分享卡</button></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 03 五问快筛 ============ -->
+  <section class="sec" id="screener">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="idx">03</span>
+        <div class="kicker">五问快筛</div>
+        <h2>拿不准的消息，<em>先过五道闸</em></h2>
+        <p class="lead">不必等官方结论。回答五个问题，就能估出这条消息的可信度——它测的不是内容真假，而是“这条消息像不像谣言”。</p>
+      </div>
+
+      <div class="screen-grid reveal">
+        <div class="q-list" id="qList"></div>
+        <aside class="gauge-box" aria-live="polite">
+          <svg class="gauge" viewBox="0 0 200 116" aria-hidden="true">
+            <path d="M20 100a80 80 0 01160 0" fill="none" stroke="var(--paper-3)" stroke-width="12" stroke-linecap="round"/>
+            <path id="gaugeArc" d="M20 100a80 80 0 01160 0" fill="none" stroke="var(--green)" stroke-width="12" stroke-linecap="round"
+                  stroke-dasharray="251.3" stroke-dashoffset="251.3" style="transition:stroke-dashoffset .5s ease,stroke .4s"/>
+          </svg>
+          <div class="gauge-val"><span id="gVal">0</span><i>%</i></div>
+          <div class="gauge-level low" id="gLevel">风险较低</div>
+          <ul class="gauge-advice" id="gAdvice"></ul>
+          <button class="gauge-reset" id="gReset" type="button">重新填写</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 04 数字 ============ -->
+  <section class="sec" id="facts">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="idx">04</span>
+        <div class="kicker">数字速查</div>
+        <h2>记住这几个数，<em>少被带一次节奏</em></h2>
+        <p class="lead">谣言最爱在数字上动手脚：把 15 年说成永远，把“年度限额”说成“账户余额”。下面这些数字，能当场把话怼回去。</p>
+      </div>
+      <div class="facts reveal" id="factsGrid"></div>
+
+      <div class="timeline reveal">
+        <h4>最 低 缴 费 年 限 · 逐 年 提 高 时 间 表</h4>
+        <div class="tl-bars" id="tlBars"></div>
+        <div class="tl-scale"><span>2029 · 15 年</span><span>2034 · 17.5 年</span><span>2039 · 20 年</span></div>
+        <p class="tl-note">柱高代表当年的最低缴费年限：2030 年 1 月 1 日起每年提高 6 个月，2039 年达到 20 年。2025—2029 年退休的职工仍按 15 年执行。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 05 渠道 ============ -->
+  <section class="sec" id="channels">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="idx">05</span>
+        <div class="kicker">核验渠道</div>
+        <h2>把谣言交给<em>权威渠道</em></h2>
+        <p class="lead">遇到拿不准的消息，别在群里求证——群里的答案往往也是转来的。去下面这些地方查一手信息。</p>
+      </div>
+      <div class="channels reveal" id="channelsGrid"></div>
+      <p class="notice">
+        <b>说明：</b>本页所列判断与出处，均依据人力资源社会保障部、国家医保局、中国政府网、天津市人社局与天津市医保局公开信息整理，逐条标注机构、日期与链接。
+        政策会更新，具体执行请以官方最新发布为准；日期为文件发布或施行时间。
+      </p>
+      <div class="report-cta reveal">
+        <div>
+          <h3>发现新谣言怎么办？</h3>
+          <p>别转发、别扩散，交给权威渠道核实举报。</p>
+        </div>
+        <a class="btn" href="https://www.12377.cn/" target="_blank" rel="noopener">前往 12377 举报</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-main">
+    <div>
+      <div class="slogan">不信谣，不传谣<br>让真相跑在<em>谣言前面</em></div>
+      <div class="foot-theme">抵制网络谣言 · 点亮“津”彩网络</div>
+      <div class="ai-label">AI 辅助整理 · 人工核对出处</div>
+    </div>
+    <div class="colophon">
+      <b>内容说明</b>
+      16 条样本覆盖社保、养老、医保、求职四类高频误传，真假各 8 条，出处逐条标注，可点击回溯原文。
+      <b>使用说明</b>
+      本页为公益辟谣互动演示的再设计版本，非官方发布页；引用政策以官方原文为准。
+      <b>版权说明</b>
+      页面代码与视觉为本项目原创绘制；引用政策文本仅作科普说明，已注明出处。
+    </div>
+  </div>
+  <div class="wrap foot-bar">
+    <span>津门识谣局 · 2026</span>
+    <span>·</span>
+    <span>共 16 条样本 / 8 条谣言 / 8 条真消息</span>
+    <span class="spacer"></span>
+    <button id="replayOnboard" type="button">重看使用说明</button>
+    <button id="resetAll" type="button">清空进度</button>
+  </div>
+</footer>
+
+<button class="fab" id="fab" type="button">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5M6 11l6-6 6 6"/></svg>
+  回到鉴定台
+</button>
+<dialog id="intro" aria-labelledby="introTitle">
+  <div class="intro-in">
+    <div class="intro-top"><span class="mark">津</span><span class="intro-k">使用说明 · 约 30 秒</span></div>
+    <h2 id="introTitle">三步，把一条消息看个明白</h2>
+    <ol class="intro-steps">
+      <li><b>01</b><div><strong>先判真伪</strong><p>每题三个选项，凭直觉也行。答错不可怕，错了才会进报告。</p></div></li>
+      <li><b>02</b><div><strong>再看证据</strong><p>答完立刻出现真相、套路和出处，“查看原文”能直接回到官方页面。</p></div></li>
+      <li><b>03</b><div><strong>最后拿报告</strong><p>16 题答完，生成你的盲区分析，还有一张可保存的分享卡。</p></div></li>
+    </ol>
+    <div class="intro-actions">
+      <button class="btn btn-primary" id="introStart" type="button">开始鉴定</button>
+      <button class="btn btn-ghost" id="introClose" type="button">先随便看看</button>
+    </div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+/* =========================================================
+   津门识谣局 · 样本数据
+   16 条人社领域高频消息，真假各 8 条，四类各 4 条。
+   出处：官方发布（天津人社 / 天津医保 / 人社部 / 国家医保局 / 中国政府网）
+   说明：deep link 为官方原文地址；无 deep link 的标注官方入口。
+   ========================================================= */
+
+const CASES = [
+  {
+    id: "TJ-2601", cat: "医保", rumor: true, tag: "概念混淆",
+    q: "医保卡里的钱年底会清零，得赶在 12 月 31 日前花完？",
+    truth: "个人账户的本金和利息归个人所有，当年没用完的部分结转下一年度继续使用，也可依法继承，不存在“年底清零”。《天津市城镇职工基本医疗保险规定》对此有明确表述。",
+    trap: "把“门诊统筹年度支付限额”误当成“个人账户余额”。限额是这一年最多能报销多少，不是卡里存着多少钱。",
+    tell: "看清主语：说的是“账户余额”还是“报销额度”。前者是个人财产，不会作废。",
+    org: "天津市医疗保障局《医保账户清算》办事指南", date: "2020-12-01",
+    url: "https://ylbz.tj.gov.cn/fwzn/ybjbzn/202012/t20201201_4207771.html"
+  },
+  {
+    id: "TJ-2602", cat: "社保", rumor: false, tag: "旧经验过时",
+    q: "换城市工作，养老保险关系可以跨省转移，而且线上就能申请？",
+    truth: "可以。全国人社政务服务平台、国家社会保险公共服务平台、掌上 12333 均已开通企业职工养老保险关系跨省转移网上申请。在新就业地参保后提交申请，由转入地经办机构受理，不用两地来回跑；制度内转移办理时限为 5 个工作日。",
+    trap: "“转移要跑两地社保局”的旧经验还没更新，于是把“线上能办”当成骗局。",
+    tell: "政策类消息先看发布主体：只有人社部官网、国家社保平台上真实存在的服务，才可能为真。",
+    org: "人力资源社会保障部《社保服务“跨省通办”》", date: "2022-01-27",
+    url: "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202201/t20220127_433757.html"
+  },
+  {
+    id: "TJ-2603", cat: "养老", rumor: true, tag: "旧标准未更新",
+    q: "养老保险缴满 15 年，就可以停缴、坐等退休领钱？",
+    truth: "领养老金有两个前提：达到法定退休年龄，且累计缴费达到最低缴费年限。最低缴费年限从 2030 年 1 月 1 日起由 15 年逐步提高到 20 年，每年提高 6 个月。只缴满 15 年就停缴，到龄时可能年限不够。",
+    trap: "“15 年”是旧标准，被当成了永久标准。政策已经改了，很多转发还停留在几年前。",
+    tell: "看到“只要……就能……”，先找年份：这条规则从哪一年开始执行？",
+    org: "天津市人民政府《弹性退休，往前往后如何“弹”？》", date: "2025-01-02",
+    url: "https://www.tj.gov.cn/zmhd/hygqx/202501/t20250102_6821712.html"
+  },
+  {
+    id: "TJ-2604", cat: "求职", rumor: true, tag: "稀缺催促",
+    q: "交一笔“内推费”，就能拿到央国企的 offer？",
+    truth: "正规招聘不收费，更不会要求向个人账户转账。天津市人社局在清理整顿人力资源市场秩序专项行动中，明确把以“保 offer”“央国企内推”“保录直签”“高薪岗位”等话术发布虚假招聘信息，以及“招转培”“培训贷”，列为重点整治的违法违规行为。",
+    trap: "把稀缺资源包装成商品：名额有限、内部关系、先交定金，用“机会成本”逼你立刻决定。",
+    tell: "只要开口要钱——报名费、内推费、押金、培训费，无论说得多好听，先停下。",
+    org: "天津市人力资源和社会保障局《关于公开征集人力资源服务领域违法违规行为线索的公告》", date: "2026-06-15",
+    url: "https://hrss.tj.gov.cn/xinwenzixun/gggsnew/202606/t20260615_7318356.html"
+  },
+  {
+    id: "TJ-2605", cat: "养老", rumor: false, tag: "生效日期误读",
+    q: "2025 到 2029 年退休的人，最低缴费年限仍然是 15 年？",
+    truth: "是。最低缴费年限从 2030 年 1 月 1 日起才逐步提高，每年提高 6 个月，用 10 年时间从 15 年提到 20 年。2025—2029 年退休的职工，最低缴费年限仍为 15 年，这 5 年是缓冲期。",
+    trap: "把“新规”当成“立刻生效”，于是误以为 2026 年退休也要缴满 20 年。",
+    tell: "政策都有生效日期。读原文里的“自……起施行”，比读转发标题可靠得多。",
+    org: "全国人大常委会《关于实施渐进式延迟法定退休年龄的决定》", date: "2024-09-13",
+    url: "https://www.gov.cn/yaowen/liebiao/202409/content_6974294.htm"
+  },
+  {
+    id: "TJ-2606", cat: "社保", rumor: true, tag: "损失恐惧",
+    q: "社保断缴超过三个月，之前交的钱就清零了？",
+    truth: "养老保险缴费年限累计计算，不会因断缴清零，参保记录与个人账户储存额长期保留并持续计息。职工医保断缴会影响连续缴费年限核算，并可能设置等待期，但个人账户余额不会消失。居民医保自 2025 年起按国办发〔2024〕38 号执行固定 3 个月、另加变动等待期。",
+    trap: "“断缴等于清零”利用了人对损失的恐惧，听起来像惩罚，很容易被当真。",
+    tell: "分清“累计缴费年限”和“连续缴费年限”：前者不清零，后者影响待遇核算。",
+    org: "天津市人民政府《政民零距离》市人社局答复", date: "2024-12-13",
+    url: "https://www.tj.gov.cn/zmhd/wmfkxd/202412/t20241213_6804645.html"
+  },
+  {
+    id: "TJ-2607", cat: "医保", rumor: false, tag: "操作细节缺失",
+    q: "职工医保个人账户的钱，可以给配偶、父母、子女等近亲属用？",
+    truth: "可以。个人账户可家庭共济，用于支付近亲属在定点机构就医购药的个人负担费用，也可为近亲属缴纳居民医保、长期护理保险个人缴费。目前已支持跨省共济，通过国家医保服务平台 App 建立共济关系即可。",
+    trap: "把“共济”理解成“借卡”。共济用的是账户余额，就医购药仍须使用患者本人的医保凭证。",
+    tell: "真政策往往写得出手指几步就能完成的路径：哪个 App、点哪一项、绑定谁。",
+    org: "国家医保局、财政部《关于做好职工基本医疗保险个人账户跨省共济工作的通知》", date: "2026-01-09",
+    url: "https://www.nhsa.gov.cn/art/2026/1/9/art_53_19294.html"
+  },
+  {
+    id: "TJ-2608", cat: "求职", rumor: false, tag: "渠道不知情",
+    q: "求职遇到收费内推、“培训贷”，可以打 12333 投诉维权？",
+    truth: "可以。人社部门依托 12333 服务热线、信访投诉窗口设立毕业生求职维权绿色通道，对投诉案件优先核查、限时办结。遇到“黑职介”、虚假招聘、违规收费、付费内推、“招转培”“培训贷”，都可以通过 12333 反映。",
+    trap: "很多人不知道 12333 也管招聘乱象，以为它只是“问社保的”。",
+    tell: "12333 是人力资源社会保障统一热线，就业、社保、劳动关系都能问，且免费。",
+    org: "人力资源社会保障部 12333 服务平台", date: "2026-12-02",
+    url: "https://www.12333.gov.cn/"
+  },
+  {
+    id: "TJ-2609", cat: "医保", rumor: true, tag: "身份错位",
+    q: "家人住院，直接拿我的医保卡去刷就行，反正钱是一家的？",
+    truth: "不行。这属于冒名就医，是欺诈骗保。家庭共济共用的是个人账户余额，不是参保身份；就医购药必须使用患者本人的医保凭证，按规定享受本人对应的待遇。出借、冒用医疗保障凭证，会被依法处理。",
+    trap: "把“个人账户家庭共济”简化成“医保卡可以借”，一句口耳相传，就把违规说成了便民。",
+    tell: "记住一句话：钱可以共济，卡不能共用。涉及身份凭证的，一律用本人的。",
+    org: "《医疗保障基金使用监督管理条例》，2021 年 5 月 1 日起施行", date: "2021-05-01",
+    url: "https://www.nhsa.gov.cn/"
+  },
+  {
+    id: "TJ-2610", cat: "求职", rumor: true, tag: "从众心理",
+    q: "试用期先不缴社保，等转正了再一起补上，这是行业惯例？",
+    truth: "不合法。用人单位应当自用工之日起 30 日内为职工办理社会保险登记。试用期包含在劳动合同期限内，属于劳动关系存续期间，必须依法参保缴费。“转正再缴”不能免除单位的缴费义务。",
+    trap: "“大家都这样”是最强的说服力，也最容易让人放弃核实。",
+    tell: "听到“惯例”两个字，就问一句：法律怎么写的？《社会保险法》第五十八条写着 30 日。",
+    org: "《中华人民共和国社会保险法》第五十八条", date: "2011-07-01",
+    url: "https://www.gov.cn/"
+  },
+  {
+    id: "TJ-2611", cat: "养老", rumor: true, tag: "一刀切概括",
+    q: "延迟退休一刀切，以后所有人都得干到 65 岁？",
+    truth: "不是。按《关于实施渐进式延迟法定退休年龄的决定》，自 2025 年 1 月 1 日起用 15 年时间逐步延迟：男职工由 60 岁延到 63 岁，女职工由 55 岁延到 58 岁、由 50 岁延到 55 岁；同时实行弹性退休，可自愿提前或延后，最长不超过 3 年。不同出生年月对应不同退休时间，不存在“一刀切到 65 岁”。",
+    trap: "把“渐进”读成“一步到位”，再用一个整数概括复杂方案，传播起来最省事。",
+    tell: "把“每个人”“所有人”挂在嘴边的政策解读，基本都不准确。",
+    org: "全国人大常委会《关于实施渐进式延迟法定退休年龄的决定》", date: "2024-09-13",
+    url: "https://www.gov.cn/yaowen/liebiao/202409/content_6974294.htm"
+  },
+  {
+    id: "TJ-2612", cat: "社保", rumor: true, tag: "中介话术",
+    q: "没有单位的人想缴社保，只能找公司“挂靠代缴”？",
+    truth: "不用，也不该。通过虚构劳动关系挂靠参保、代缴社保，属于违法违规行为，情节严重的可能被认定为骗保，缴费记录也可能被清理，钱和年限两头落空。正规路径是以个人身份参保，或按规定参加城乡居民社会保险。",
+    trap: "中介把“违规操作”说成“唯一途径”，再收一笔服务费。",
+    tell: "官方渠道能办的事，不会只在某个中介嘴里出现。先查当地人社 App 或经办窗口。",
+    org: "《中华人民共和国社会保险法》第八十八条（骗取社会保险待遇的法律责任）", date: "2011-07-01",
+    url: "https://www.mohrss.gov.cn/"
+  },
+  {
+    id: "TJ-2613", cat: "医保", rumor: false, tag: "旧流程惯性",
+    q: "跨省异地就医，备案之后可以直接刷医保码结算，不用先垫钱再回老家报？",
+    truth: "是的。办理跨省异地就医备案后，在已开通直接结算的定点医疗机构，可持医保电子凭证或社保卡直接结算住院、门诊费用，个人只需支付自付部分。备案可通过国家医保服务平台 App、国家异地就医备案小程序等线上办理。",
+    trap: "很多人还停留在“先垫钱、再拿票据回参保地报销”的旧流程。",
+    tell: "政策升级常常发生在“办事方式”上——多查一次官方 App，可能省掉一趟路。",
+    org: "国家医保局、财政部《关于进一步做好基本医疗保险跨省异地就医直接结算工作的通知》", date: "2022 年",
+    url: "https://www.nhsa.gov.cn/"
+  },
+  {
+    id: "TJ-2614", cat: "养老", rumor: false, tag: "办事记忆过时",
+    q: "领养老金要每年去社保局排队按手印认证，行动不便也得本人到场？",
+    truth: "不必都到现场。领取社会保险待遇资格认证已支持线上办理，可通过电子社保卡、掌上 12333 等渠道进行人脸识别认证；对高龄、行动不便人员，多地提供上门认证，或通过数据比对实现“静默认证”。具体方式以当地社保经办机构公布为准。",
+    trap: "十年前的办事记忆，遇上“每年必须本人到场”的说法，很容易被当成现行规定。",
+    tell: "凡是“必须到现场”的消息，先打 12333 问一句，通常都有线上替代方案。",
+    org: "人力资源社会保障部 · 领取社会保险待遇资格认证服务", date: "现行",
+    url: "https://www.12333.gov.cn/"
+  },
+  {
+    id: "TJ-2615", cat: "求职", rumor: false, tag: "纸质惯性",
+    q: "和公司签电子劳动合同，法律效力和纸质合同一样吗？",
+    truth: "一样。人社部《电子劳动合同订立指引》明确，依法订立的电子劳动合同与纸质劳动合同具有同等法律效力。用人单位与劳动者协商一致，可以采用电子形式订立书面劳动合同，但需使用符合法律规定的电子签名，并保证内容完整、可随时调取查用。",
+    trap: "“没盖章、没按手印就不算数”的纸质时代经验，让人对电子合同天然不信任。",
+    tell: "判断效力看“是否符合法定形式”，不看“是不是纸”。",
+    org: "人力资源社会保障部《电子劳动合同订立指引》", date: "2021-07-01",
+    url: "https://www.mohrss.gov.cn/"
+  },
+  {
+    id: "TJ-2616", cat: "社保", rumor: false, tag: "权利不知情",
+    q: "灵活就业人员也能自己参加职工养老保险和职工医保，不必找单位挂靠？",
+    truth: "可以。无雇工的个体工商户、未在用人单位参加基本养老保险的非全日制从业人员以及其他灵活就业人员，可以自愿以个人身份参加企业职工基本养老保险，费用由个人缴纳；职工基本医疗保险同样可以灵活就业人员身份参加。缴费基数和比例按当地规定执行。",
+    trap: "不知道个人也能参保，就容易被“必须挂靠”的中介带偏。",
+    tell: "参保是权利，不是单位给的福利。个人身份同样能参保。",
+    org: "《中华人民共和国社会保险法》第十条、第二十三条", date: "2011-07-01",
+    url: "https://www.mohrss.gov.cn/"
+  }
+];
+
+const FACTS = [
+  { n: "30", unit: "日", t: "用工之日起办理参保登记", d: "试用期同样算在内。《社会保险法》第五十八条。" },
+  { n: "15→20", unit: "年", t: "最低缴费年限逐步提高", d: "2030 年起每年 +6 个月，用 10 年到位。" },
+  { n: "63 / 58 / 55", unit: "岁", t: "渐进式延迟退休目标年龄", d: "男职工 63；女职工 58、55。可弹性 ±3 年。" },
+  { n: "3", unit: "个月", t: "居民医保固定待遇等待期", d: "2025 年起按国办发〔2024〕38 号执行。" },
+  { n: "5", unit: "工作日", t: "养老保险关系转移办结时限", d: "制度内转移，线上提交即可。" },
+  { n: "12333", unit: "热线", t: "人社政策与维权统一入口", d: "就业、社保、劳动关系都能问。" }
+];
+
+const CHANNELS = [
+  { ico: "社", name: "天津市人力资源和社会保障局", desc: "社保、养老、就业政策原文", url: "https://hrss.tj.gov.cn/", site: "hrss.tj.gov.cn" },
+  { ico: "医", name: "天津市医疗保障局", desc: "医保待遇与个人账户政策", url: "https://ylbz.tj.gov.cn/", site: "ylbz.tj.gov.cn" },
+  { ico: "电", name: "12333 人社服务热线", desc: "点击拨号 · 政策咨询与投诉", url: "tel:12333", site: "12333.gov.cn" },
+  { ico: "举", name: "12377 网络举报中心", desc: "发现谣言，在线举报", url: "https://www.12377.cn/", site: "12377.cn" },
+  { ico: "谣", name: "中国互联网联合辟谣平台", desc: "全国辟谣信息汇总与查证", url: "https://www.piyao.org.cn/", site: "piyao.org.cn" },
+  { ico: "平", name: "国家社会保险公共服务平台", desc: "参保查询、转移申请", url: "https://si.12333.gov.cn/", site: "si.12333.gov.cn" }
+];
+/* =========================================================
+   津门识谣局 · 交互逻辑
+   无依赖，单文件运行
+   ========================================================= */
+(function () {
+  "use strict";
+
+  var $ = function (id) { return document.getElementById(id); };
+  var TOTAL = CASES.length;
+  var store = {
+    get: function (k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+    set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  };
+  var answers = store.get("tjm_answers", {}) || {};
+  var current = 0;
+  var streak = 0;
+
+  function pad2(n) { return (n < 10 ? "0" : "") + n; }
+  function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+  function clamp(n, a, b) { return Math.max(a, Math.min(b, n)); }
+
+  /* ---------- 统计 ---------- */
+  function stats() {
+    var done = 0, right = 0, wrong = 0, unsure = 0;
+    CASES.forEach(function (c) {
+      var a = answers[c.id];
+      if (!a) return;
+      done++;
+      if (a === "unsure") { unsure++; return; }
+      if ((a === "fake") === c.rumor) right++; else wrong++;
+    });
+    return { done: done, right: right, wrong: wrong, unsure: unsure };
+  }
+  function answerOf(c) { return answers[c.id]; }
+  function isRight(c, a) { return a && a !== "unsure" && ((a === "fake") === c.rumor); }
+
+  /* ---------- 进度条 ---------- */
+  var rail = $("rail");
+  CASES.forEach(function (c, i) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "tick";
+    b.setAttribute("aria-label", "第 " + (i + 1) + " 题 · " + c.cat);
+    b.addEventListener("click", function () { renderCase(i); });
+    rail.appendChild(b);
+  });
+  function paintRail() {
+    var ticks = rail.querySelectorAll(".tick");
+    CASES.forEach(function (c, i) {
+      var a = answers[c.id], t = ticks[i];
+      t.className = "tick" + (i === current ? " now" : "");
+      if (a) t.classList.add(isRight(c, a) ? "ok" : (a === "unsure" ? "mid" : "bad"));
+      t.title = "第 " + (i + 1) + " 题 · " + c.cat + (a ? (isRight(c, a) ? " · 正确" : (a === "unsure" ? " · 存疑" : " · 有误")) : "");
+    });
+  }
+
+  /* ---------- 渲染单题 ---------- */
+  function renderCase(i) {
+    current = clamp(i, 0, TOTAL - 1);
+    var c = CASES[current];
+    var a = answerOf(c);
+    $("cCat").textContent = c.cat;
+    $("cNo").textContent = pad2(current + 1) + " / " + TOTAL;
+    $("cQ").textContent = c.q;
+
+    var tag = $("cTag");
+    if (a) { tag.textContent = "套路 · " + c.tag; tag.hidden = false; } else { tag.hidden = true; }
+
+    var vs = $("verdicts").querySelectorAll(".v");
+    Array.prototype.forEach.call(vs, function (b) {
+      b.disabled = false;
+      b.classList.remove("chosen", "truth");
+      b.setAttribute("aria-pressed", "false");
+    });
+    $("verdicts").classList.toggle("locked", !!a);
+    $("cAsk").textContent = a ? "本题已鉴定，答案与出处如下。" : "这条消息，你怎么判？";
+
+    if (a) {
+      paintAnswer(c, a, false);
+      openReveal(true);
+    } else {
+      closeReveal();
+    }
+    paintRail();
+    paintStats();
+    paintReport();
+  }
+
+  function paintAnswer(c, a, animate) {
+    var right = isRight(c, a);
+    var lvl = a === "unsure" ? "mid" : (right ? "right" : "wrong");
+    var text = a === "unsure"
+      ? "存疑 · 这其实是" + (c.rumor ? "谣言" : "真消息") + "（存疑已记入报告）"
+      : (right ? "判断正确 · 这是" + (c.rumor ? "谣言" : "真消息")
+               : "判断有误 · 这其实是" + (c.rumor ? "谣言" : "真消息"));
+    var line = $("vLine");
+    line.className = "verdict-line " + lvl;
+    line.textContent = text;
+
+    var seal = $("seal");
+    seal.textContent = c.rumor ? "谣言" : "属实";
+    seal.className = "seal" + (c.rumor ? "" : " real");
+    var stamp = $("stamp");
+    stamp.classList.remove("on");
+    if (animate) { void stamp.offsetWidth; requestAnimationFrame(function () { stamp.classList.add("on"); }); }
+    else { stamp.classList.add("on"); }
+
+    var vs2 = $("verdicts").querySelectorAll(".v");
+    Array.prototype.forEach.call(vs2, function (b) {
+      var v = b.getAttribute("data-v");
+      if (v === a) b.classList.add("chosen");
+      if (v !== "unsure" && ((v === "fake") === c.rumor)) b.classList.add("truth");
+    });
+
+    $("tTruth").textContent = c.truth;
+    $("tTrap").textContent = c.trap;
+    $("tTell").textContent = c.tell;
+    $("tSrc").innerHTML = esc(c.org) + " · " + esc(c.date) +
+      ' <a href="' + c.url + '" target="_blank" rel="noopener">查看原文 ↗</a>';
+    $("nextBtn").textContent = nextIndex() === null && stats().done === TOTAL ? "查看体检报告" : "下一题";
+  }
+
+  function openReveal(instant) {
+    var w = $("revealWrap");
+    if (instant) { w.style.transition = "none"; }
+    w.classList.add("open");
+    if (instant) { void w.offsetHeight; w.style.transition = ""; }
+  }
+  function closeReveal() {
+    $("revealWrap").classList.remove("open");
+    $("stamp").classList.remove("on");
+  }
+
+  function nextIndex() {
+    for (var k = 1; k <= TOTAL; k++) {
+      var j = (current + k) % TOTAL;
+      if (!answers[CASES[j].id]) return j;
+    }
+    return null;
+  }
+
+  /* ---------- 作答 ---------- */
+  function answer(v) {
+    var c = CASES[current];
+    if (answers[c.id]) return;
+    answers[c.id] = v;
+    store.set("tjm_answers", answers);
+
+    var right = isRight(c, v);
+    if (right) streak++; else streak = 0;
+    $("stStreak").textContent = streak;
+
+    var vs = $("verdicts").querySelectorAll(".v");
+    Array.prototype.forEach.call(vs, function (b) { b.disabled = true; });
+    $("verdicts").classList.add("locked");
+    $("cAsk").textContent = "本题已鉴定，答案与出处如下。";
+    $("cTag").textContent = "套路 · " + c.tag;
+    $("cTag").hidden = false;
+
+    paintAnswer(c, v, true);
+    openReveal(false);
+    paintRail();
+    paintStats();
+    paintReport();
+
+    if (v === "unsure") toast("存疑已记入报告");
+    else if (right) toast(streak >= 3 ? "连对 " + streak + " 题，很稳" : "判断正确");
+    else toast("判断有误，看看真相");
+
+    var s = stats();
+    if (s.done === TOTAL) setTimeout(function () { toast("16 题全部鉴定完成，体检报告已生成"); }, 900);
+  }
+
+  /* ---------- 顶部统计 ---------- */
+  function paintStats() {
+    var s = stats();
+    $("stDone").textContent = pad2(s.done);
+    $("stRight").textContent = pad2(s.right);
+    $("streakWrap").classList.toggle("hot", streak >= 3);
+    if (streak >= 3) $("stStreak").textContent = streak;
+  }
+
+  /* ---------- 报告 ---------- */
+  var TRAP_NOTES = {
+    "概念混淆": "把两个相近的词换着用，让你在熟悉的词上放松警惕。",
+    "旧经验过时": "用你记忆里的旧流程，否定已经升级的新服务。",
+    "旧标准未更新": "把一个已经作废的数字，说成现行规定。",
+    "稀缺催促": "用名额和时限制造紧迫感，让你来不及核实。",
+    "生效日期误读": "把“即将实施”说成“已经实施”。",
+    "损失恐惧": "强调你会失去什么，而不是事实是什么。",
+    "操作细节缺失": "只给结论不给路径，而真政策通常能写到具体步骤。",
+    "渠道不知情": "利用你不知道的官方渠道，制造无力感。",
+    "身份错位": "把“钱可以共用”偷换成“卡可以共用”。",
+    "从众心理": "用“大家都这样”替代法律依据。",
+    "一刀切概括": "用“所有人”“一律”概括一个有过渡期的方案。",
+    "中介话术": "把违规操作包装成唯一途径，顺便收服务费。",
+    "旧流程惯性": "用旧流程否定新便利，让你多花钱、多跑腿。",
+    "办事记忆过时": "拿十年前的办事体验，当成今天的规矩。",
+    "纸质惯性": "用“没盖章就不算”的旧观念，否定电子凭证。",
+    "权利不知情": "不告诉你还有这条路，你自然只能听他的。"
+  };
+
+  function paintReport() {
+    var s = stats();
+    var lock = $("reportLock"), body = $("reportBody"), foot = $("reportFoot");
+    if (s.done === 0) { lock.hidden = false; body.hidden = true; foot.hidden = true; return; }
+    lock.hidden = true; body.hidden = false; foot.hidden = false;
+
+    var rate = Math.round((s.right / s.done) * 100);
+    $("dialVal").innerHTML = rate + "<i>%</i>";
+    var arc = $("dialArc");
+    arc.setAttribute("stroke-dashoffset", (502.65 * (1 - rate / 100)).toFixed(1));
+    arc.setAttribute("stroke", rate >= 80 ? "var(--navy-2)" : (rate >= 50 ? "var(--gold)" : "var(--red)"));
+
+    $("sgRight").textContent = s.right;
+    $("sgWrong").textContent = s.wrong;
+    $("sgUnsure").textContent = s.unsure;
+
+    var cats = ["社保", "养老", "医保", "求职"];
+    var html = "";
+    cats.forEach(function (cat) {
+      var list = CASES.filter(function (c) { return c.cat === cat; });
+      var r = list.filter(function (c) { return isRight(c, answers[c.id]); }).length;
+      var pct = (r / list.length) * 100;
+      html += '<div class="cat-row"><span>' + cat + "</span>" +
+        '<div class="pbar"><i class="' + (pct < 50 ? "warn" : "") + '" style="width:' + pct + '%"></i></div>' +
+        "<em>" + r + " / " + list.length + "</em></div>";
+    });
+    $("catBars").innerHTML = html;
+
+    var missed = CASES.filter(function (c) { return answers[c.id] && !isRight(c, answers[c.id]); });
+    var diag = $("diagnosis");
+    if (s.done < TOTAL) {
+      diag.innerHTML = "还差 <b>" + (TOTAL - s.done) + "</b> 题没有鉴定。答完全部 16 题后，这里会给出你的盲区分析和话术画像。";
+    } else {
+      var best = null, worst = null;
+      cats.forEach(function (cat) {
+        var list = CASES.filter(function (c) { return c.cat === cat; });
+        var r = list.filter(function (c) { return isRight(c, answers[c.id]); }).length;
+        var o = { cat: cat, r: r, n: list.length };
+        if (!best || r > best.r) best = o;
+        if (!worst || r < worst.r) worst = o;
+      });
+      var counts = {};
+      missed.forEach(function (c) { counts[c.tag] = (counts[c.tag] || 0) + 1; });
+      var topTag = null;
+      Object.keys(counts).forEach(function (k) { if (!topTag || counts[k] > counts[topTag]) topTag = k; });
+
+      var t = "你在 <b>" + worst.cat + "</b> 类消息上失分最多（" + worst.r + "/" + worst.n + "），" + best.cat + " 类最稳（" + best.r + "/" + best.n + "）。";
+      if (s.wrong === 0 && s.unsure === 0) {
+        t = "16 题全对，判断非常稳。真正的难点不在题里——遇到拿不准的消息，记得回到原文核日期和文号。";
+      } else if (topTag) {
+        t += "看错的题会发现，它们大多用了同一招：<b>" + topTag + "</b>——" + TRAP_NOTES[topTag] + " 下次遇到同类话术，先去官方网站找原文。";
+      }
+      if (s.unsure >= 3) t += " 你有 " + s.unsure + " 题选了“不确定”，这说明你对这几类政策还没把握，可以重点看这几题的出处。";
+      diag.innerHTML = t;
+    }
+
+    var mh = "";
+    missed.forEach(function (c) {
+      var i = CASES.indexOf(c);
+      mh += '<button type="button" data-jump="' + i + '">' + pad2(i + 1) + " · " + c.cat + " · " + (answers[c.id] === "unsure" ? "存疑" : "判断有误") + "</button>";
+    });
+    $("missedList").innerHTML = mh;
+    Array.prototype.forEach.call($("missedList").querySelectorAll("button"), function (b) {
+      b.addEventListener("click", function () {
+        var i = parseInt(b.getAttribute("data-jump"), 10);
+        renderCase(i);
+        document.getElementById("quiz").scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+  }
+
+  /* ---------- 分享卡 ---------- */
+  function drawShare() {
+    var c = $("shareCanvas");
+    var g = c.getContext("2d");
+    var W = c.width, H = c.height;
+    var s = stats();
+    var rate = s.done ? Math.round((s.right / s.done) * 100) : 0;
+
+    g.clearRect(0, 0, W, H);
+    g.fillStyle = "#F3EFE6"; g.fillRect(0, 0, W, H);
+    g.strokeStyle = "#D8CFBC"; g.lineWidth = 2; g.strokeRect(40, 40, W - 80, H - 80);
+    g.strokeStyle = "#E7DFCE"; g.lineWidth = 1; g.strokeRect(54, 54, W - 108, H - 108);
+
+    var SANS = "'Microsoft YaHei','PingFang SC','Hiragino Sans GB',sans-serif";
+    var SERIF = "'Songti SC','SimSun','Noto Serif SC',serif";
+    var KAI = "'KaiTi','STKaiti','SimSun',serif";
+    var INK = "#1A2433", MUTED = "#8A8272", RED = "#B23A26", NAVY = "#15324F";
+
+    // 顶部品牌
+    g.fillStyle = RED; g.fillRect(96, 96, 64, 64);
+    g.fillStyle = "#fff"; g.font = "40px " + KAI; g.textAlign = "center"; g.textBaseline = "middle";
+    g.fillText("津", 128, 130);
+    g.textAlign = "left"; g.textBaseline = "alphabetic";
+    g.fillStyle = INK; g.font = "700 34px " + SANS; g.fillText("津门识谣局", 180, 126);
+    g.fillStyle = MUTED; g.font = "16px " + SANS;
+    if ("letterSpacing" in g) g.letterSpacing = "6px";
+    g.fillText("TIANJIN RUMOR CHECK", 182, 152);
+    if ("letterSpacing" in g) g.letterSpacing = "0px";
+    g.textAlign = "right"; g.fillStyle = MUTED; g.font = "18px " + SANS; g.fillText("2026.12", W - 96, 130);
+    g.textAlign = "left";
+    g.strokeStyle = "#D8CFBC"; g.lineWidth = 1;
+    g.beginPath(); g.moveTo(96, 200); g.lineTo(W - 96, 200); g.stroke();
+
+    // 标题
+    g.fillStyle = MUTED; g.font = "22px " + SANS;
+    if ("letterSpacing" in g) g.letterSpacing = "10px";
+    g.fillText("识 谣 体 检 单", 96, 262);
+    if ("letterSpacing" in g) g.letterSpacing = "0px";
+
+    // 大分数
+    g.fillStyle = INK; g.font = "900 190px " + SANS;
+    var big = String(rate);
+    g.fillText(big, 92, 452);
+    var bw = g.measureText(big).width;
+    g.fillStyle = MUTED; g.font = "700 54px " + SANS; g.fillText("%", 100 + bw, 452);
+    g.fillStyle = MUTED; g.font = "22px " + SANS;
+    g.fillText("判 断 正 确 率", 100 + bw + 70, 452);
+
+    g.fillStyle = "#48536A"; g.font = "26px " + SANS;
+    g.fillText("16 条人社消息中，你判断正确 " + s.right + " 条", 96, 512);
+
+    // 三个数据
+    var cols = [["正确", s.right, NAVY], ["有误", s.wrong, RED], ["存疑", s.unsure, "#A9812F"]];
+    cols.forEach(function (col, i) {
+      var x = 96 + i * 300;
+      g.fillStyle = col[2]; g.font = "900 56px " + SANS; g.fillText(String(col[1]), x, 610);
+      g.fillStyle = MUTED; g.font = "18px " + SANS; g.fillText(col[0], x, 644);
+    });
+
+    // 分类条
+    g.strokeStyle = "#D8CFBC"; g.beginPath(); g.moveTo(96, 690); g.lineTo(W - 96, 690); g.stroke();
+    var cats = ["社保", "养老", "医保", "求职"];
+    cats.forEach(function (cat, i) {
+      var list = CASES.filter(function (c2) { return c2.cat === cat; });
+      var r = list.filter(function (c2) { return isRight(c2, answers[c2.id]); }).length;
+      var y = 740 + i * 62;
+      g.fillStyle = INK; g.font = "700 22px " + SANS; g.fillText(cat, 96, y + 16);
+      g.fillStyle = "#E4DCCB"; g.fillRect(190, y, 620, 12);
+      g.fillStyle = r >= 3 ? NAVY : (r >= 2 ? "#A9812F" : RED);
+      g.fillRect(190, y, Math.max(2, 620 * (r / 4)), 12);
+      g.fillStyle = MUTED; g.font = "20px " + SANS; g.textAlign = "right"; g.fillText(r + " / 4", W - 96, y + 16); g.textAlign = "left";
+    });
+
+    // 盲区
+    var worst = cats[0], worstR = 99;
+    cats.forEach(function (cat) {
+      var list = CASES.filter(function (c2) { return c2.cat === cat; });
+      var r = list.filter(function (c2) { return isRight(c2, answers[c2.id]); }).length;
+      if (r < worstR) { worstR = r; worst = cat; }
+    });
+    g.fillStyle = "#FBF8F1"; g.fillRect(96, 1000, W - 192, 108);
+    g.strokeStyle = "#E7DFCE"; g.strokeRect(96, 1000, W - 192, 108);
+    g.fillStyle = MUTED; g.font = "18px " + SANS; g.fillText("最容易松口的领域", 124, 1038);
+    g.fillStyle = INK; g.font = "700 30px " + SANS + ""; g.fillText(worst + "类消息", 124, 1082);
+
+    // 印章
+    g.save();
+    g.translate(W - 244, 1074); g.rotate(-12 * Math.PI / 180);
+    g.strokeStyle = RED; g.lineWidth = 6; g.beginPath(); g.arc(0, 0, 78, 0, Math.PI * 2); g.stroke();
+    g.lineWidth = 2; g.beginPath(); g.arc(0, 0, 66, 0, Math.PI * 2); g.stroke();
+    g.fillStyle = RED; g.font = "46px " + KAI; g.textAlign = "center"; g.textBaseline = "middle";
+    g.fillText("已鉴定", 0, 4);
+    g.restore();
+    g.textAlign = "left"; g.textBaseline = "alphabetic";
+
+    // 主张
+    g.fillStyle = INK; g.font = "700 52px " + SERIF; g.fillText("不信谣，不传谣", 96, 1210);
+    g.fillStyle = RED; g.font = "700 40px " + SERIF; g.fillText("让真相跑在谣言前面", 96, 1270);
+    g.fillStyle = MUTED; g.font = "18px " + SANS;
+    if ("letterSpacing" in g) g.letterSpacing = "3px";
+    g.fillText("抵制网络谣言 · 点亮“津”彩网络", 96, 1322);
+    if ("letterSpacing" in g) g.letterSpacing = "0px";
+  }
+
+  /* ---------- 五问快筛 ---------- */
+  var SCREEN_QS = [
+    { q: "这条消息最早是从哪来的？", opts: [["官方机构官网 / 官方账号", 0], ["正规媒体转载", 1], ["家人、朋友转发", 2], ["陌生群聊、截图、私信", 3]] },
+    { q: "它有没有给出可核对的出处？", opts: [["有机构名、日期，甚至文号", 0], ["只有机构名，没有日期", 1], ["只有“有关部门”“专家表示”", 2], ["完全没有出处", 3]] },
+    { q: "它读起来是什么情绪？", opts: [["平铺直叙，像在陈述事实", 0], ["稍微有点催", 1], ["制造焦虑或愤怒", 2], ["“紧急”“马上删”“不转就亏”", 3]] },
+    { q: "它要你做点什么？", opts: [["什么都不用做", 0], ["关注、加群、留联系方式", 1], ["填写身份证、银行卡等信息", 2], ["转账、付费、给验证码", 3]] },
+    { q: "它怎么处理“转发”这件事？", opts: [["没提", 0], ["建议告诉家人朋友", 1], ["要求转发到多个群", 2], ["转发才能领取 / 解锁", 3]] }
+  ];
+  var screenVals = [0, 0, 0, 0, 0];
+  var qList = $("qList");
+  SCREEN_QS.forEach(function (item, qi) {
+    var box = document.createElement("div");
+    box.className = "q-item";
+    var h = document.createElement("h4");
+    h.innerHTML = "<i>Q" + (qi + 1) + "</i><span>" + esc(item.q) + "</span>";
+    box.appendChild(h);
+    var opts = document.createElement("div");
+    opts.className = "opts";
+    item.opts.forEach(function (o, oi) {
+      var lab = document.createElement("label");
+      lab.className = "opt";
+      var inp = document.createElement("input");
+      inp.type = "radio"; inp.name = "sq" + qi; inp.value = o[1];
+      if (oi === 0) inp.checked = true;
+      var dot = document.createElement("span"); dot.className = "dot";
+      var tx = document.createElement("span"); tx.textContent = o[0];
+      lab.appendChild(inp); lab.appendChild(dot); lab.appendChild(tx);
+      inp.addEventListener("change", function () {
+        screenVals[qi] = o[1];
+        paintGauge();
+        if (window.innerWidth < 901) toast("当前风险 " + lastPct + "% · " + lastLv);
+      });
+      opts.appendChild(lab);
+    });
+    box.appendChild(opts);
+    qList.appendChild(box);
+  });
+
+  var lastPct = 0, lastLv = "";
+  function paintGauge() {
+    var sum = screenVals.reduce(function (a, b) { return a + b; }, 0);
+    var pct = Math.round((sum / 15) * 100);
+    lastPct = pct;
+    $("gVal").textContent = pct;
+    var arc = $("gaugeArc");
+    arc.setAttribute("stroke-dashoffset", (251.3 * (1 - pct / 100)).toFixed(1));
+
+    var lv, cls, color, advice;
+    if (pct < 20) {
+      lv = "风险较低"; cls = "low"; color = "var(--green)";
+      advice = ["没有明显的谣言特征，但仍建议去官网复核一次。", "转发前问自己：出处能不能点到原文？"];
+    } else if (pct < 45) {
+      lv = "需要警惕"; cls = "mid"; color = "var(--gold)";
+      advice = ["先别转。把消息里的机构名加关键词搜一遍，看有没有官网原文。", "重点核对数字和时间：年份、金额、期限最容易被改。"];
+    } else if (pct < 70) {
+      lv = "风险较高"; cls = "high"; color = "var(--red)";
+      advice = ["基本可以判定为可疑信息，建议不要转发。", "拨打 12333（人社）核实，或到官网查原文。", "如果对方要你交钱、加群、填信息，直接停止。"];
+    } else {
+      lv = "高度可疑"; cls = "max"; color = "var(--red-2)";
+      advice = ["按谣言处理：不点、不转、不给钱。", "保留截图，通过 12377 或当地网信部门举报。", "已经转账的，立即报警并联系银行止付。"];
+    }
+    if (screenVals[3] >= 2) advice.push("涉及转账、验证码或银行卡信息，风险叠加，请立即终止对话。");
+    lastLv = lv;
+    var lvEl = $("gLevel");
+    lvEl.className = "gauge-level " + cls;
+    lvEl.textContent = lv;
+    arc.setAttribute("stroke", color);
+    $("gAdvice").innerHTML = advice.map(function (a) { return "<li>" + esc(a) + "</li>"; }).join("");
+  }
+
+  /* ---------- 数字 / 时间表 / 渠道 ---------- */
+  var fg = $("factsGrid");
+  FACTS.forEach(function (f) {
+    var d = document.createElement("div");
+    d.className = "fact";
+    d.innerHTML = "<b>" + esc(f.n) + "<i>" + esc(f.unit) + "</i></b><h4>" + esc(f.t) + "</h4><p>" + esc(f.d) + "</p>";
+    fg.appendChild(d);
+  });
+
+  var tl = $("tlBars");
+  for (var y = 2029; y <= 2039; y++) {
+    var v = 15 + (y - 2029) * 0.5;
+    var bar = document.createElement("i");
+    bar.style.height = (26 + ((v - 15) / 5) * 86) + "px";
+    bar.title = y + " 年 · " + v + " 年";
+    if (y === 2029) bar.classList.add("base");
+    if (y === 2039) bar.classList.add("hot");
+    tl.appendChild(bar);
+  }
+
+  var cg = $("channelsGrid");
+  CHANNELS.forEach(function (ch) {
+    var a = document.createElement("a");
+    a.className = "channel";
+    a.href = ch.url;
+    if (ch.url.indexOf("http") === 0) { a.target = "_blank"; a.rel = "noopener"; }
+    a.innerHTML = '<span class="ico">' + esc(ch.ico) + "</span>" +
+      '<span class="txt"><strong>' + esc(ch.name) + "</strong><span>" + esc(ch.desc) + " · " + esc(ch.site) + "</span></span>" +
+      '<span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>';
+    cg.appendChild(a);
+  });
+
+  /* ---------- 主题 ---------- */
+  var themeBtn = $("themeBtn"), themeIcon = $("themeIcon");
+  var SUN = '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/>';
+  var MOON = '<path d="M21 12.8A8.5 8.5 0 1111.2 3a7 7 0 009.8 9.8z"/>';
+  function setTheme(t) {
+    document.documentElement.setAttribute("data-theme", t);
+    themeIcon.innerHTML = t === "dark" ? MOON : SUN;
+    themeBtn.setAttribute("aria-label", t === "dark" ? "切换浅色模式" : "切换深色模式");
+    themeBtn.setAttribute("aria-pressed", t === "dark" ? "true" : "false");
+    store.set("tjm_theme", t);
+  }
+  setTheme(store.get("tjm_theme", "light"));
+  themeBtn.addEventListener("click", function () {
+    setTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark");
+  });
+
+  /* ---------- 交互绑定 ---------- */
+  Array.prototype.forEach.call($("verdicts").querySelectorAll(".v"), function (b) {
+    b.addEventListener("click", function () { answer(b.getAttribute("data-v")); });
+  });
+  $("nextBtn").addEventListener("click", function () {
+    var n = nextIndex();
+    if (n === null) {
+      document.getElementById("report").scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
+    renderCase(n);
+    if (window.innerWidth < 900) $("caseCard").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  $("prevBtn").addEventListener("click", function () {
+    renderCase((current - 1 + TOTAL) % TOTAL);
+  });
+  $("jumpReport").addEventListener("click", function () {
+    document.getElementById("report").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  $("gReset").addEventListener("click", function () {
+    var ins = qList.querySelectorAll("input");
+    Array.prototype.forEach.call(ins, function (inp, i) { inp.checked = i % 4 === 0; });
+    screenVals = [0, 0, 0, 0, 0];
+    paintGauge();
+    toast("已重新填写");
+  });
+  $("againBtn").addEventListener("click", function () {
+    answers = {}; streak = 0;
+    store.set("tjm_answers", answers);
+    $("stStreak").textContent = "0";
+    $("shareWrap").classList.remove("on");
+    renderCase(0);
+    document.getElementById("quiz").scrollIntoView({ behavior: "smooth", block: "start" });
+    toast("已清空，重新开始");
+  });
+  $("resetAll").addEventListener("click", function () {
+    answers = {}; streak = 0;
+    store.set("tjm_answers", answers);
+    $("stStreak").textContent = "0";
+    renderCase(0);
+    toast("进度已清空");
+  });
+  $("copyBtn").addEventListener("click", function () {
+    var s = stats();
+    var txt = "我在「津门识谣局」鉴定了 " + s.done + " 条人社消息，判断正确 " + s.right + " 条。不信谣，不传谣，让真相跑在谣言前面。";
+    var done = function () { $("shareStatus").textContent = "成绩文案已复制，可以粘贴发送"; };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(done).catch(function () { fallbackCopy(txt, done); });
+    } else { fallbackCopy(txt, done); }
+  });
+  function fallbackCopy(txt, cb) {
+    var ta = document.createElement("textarea");
+    ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); cb(); } catch (e) { toast("复制失败，请手动长按选择"); }
+    document.body.removeChild(ta);
+  }
+  $("shareBtn").addEventListener("click", function () {
+    drawShare();
+    var wrap = $("shareWrap");
+    wrap.classList.add("on");
+    wrap.scrollIntoView({ behavior: "smooth", block: "center" });
+    $("shareStatus").textContent = "分享卡已生成，可长按保存或下载";
+  });
+  $("dlShareBtn").addEventListener("click", function () {
+    var c = $("shareCanvas");
+    try {
+      var a = document.createElement("a");
+      a.download = "识谣体检单.png";
+      a.href = c.toDataURL("image/png");
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      $("shareStatus").textContent = "图片已开始下载";
+    } catch (e) { toast("导出失败，可长按图片保存"); }
+  });
+
+  /* ---------- 进度 / 导航 / 动效 ---------- */
+  function onScroll() {
+    var y = window.scrollY || document.documentElement.scrollTop;
+    $("masthead").classList.toggle("stuck", y > 8);
+    var quiz = document.getElementById("quiz");
+    var r = quiz.getBoundingClientRect();
+    $("fab").classList.toggle("show", r.bottom < 0);
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  $("fab").addEventListener("click", function () {
+    document.getElementById("quiz").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, { threshold: 0.08 });
+    Array.prototype.forEach.call(document.querySelectorAll(".reveal"), function (el) { io.observe(el); });
+
+    var links = document.querySelectorAll("#nav a");
+    var spy = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var id = e.target.id;
+        Array.prototype.forEach.call(links, function (a) {
+          a.classList.toggle("on", a.getAttribute("href") === "#" + id);
+        });
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    ["quiz", "report", "screener", "facts", "channels"].forEach(function (id) {
+      var el = document.getElementById(id); if (el) spy.observe(el);
+    });
+  } else {
+    Array.prototype.forEach.call(document.querySelectorAll(".reveal"), function (el) { el.classList.add("in"); });
+  }
+
+  var toastTimer;
+  function toast(msg) {
+    var t = $("toast");
+    t.textContent = msg;
+    t.classList.add("on");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.remove("on"); }, 1900);
+  }
+
+  document.addEventListener("keydown", function (e) {
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    var tag = (e.target && e.target.tagName) || "";
+    if (/^(INPUT|TEXTAREA|SELECT)$/.test(tag)) return;
+    var c = CASES[current];
+    if (e.key === "1" || e.key === "r" || e.key === "R") { if (!answers[c.id]) { e.preventDefault(); answer("real"); } }
+    else if (e.key === "2" || e.key === "f" || e.key === "F") { if (!answers[c.id]) { e.preventDefault(); answer("fake"); } }
+    else if (e.key === "3" || e.key === "u" || e.key === "U") { if (!answers[c.id]) { e.preventDefault(); answer("unsure"); } }
+    else if (e.key === "ArrowRight") { e.preventDefault(); $("nextBtn").click(); }
+    else if (e.key === "ArrowLeft") { e.preventDefault(); $("prevBtn").click(); }
+  });
+
+  /* ---------- 首次说明 ---------- */
+  var intro = $("intro");
+  if (intro) {
+    if (!store.get("tjm_seen", false)) setTimeout(function () { try { intro.showModal(); } catch (e) {} }, 700);
+    $("introStart").addEventListener("click", function () {
+      store.set("tjm_seen", true);
+      intro.close();
+      document.getElementById("quiz").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+    $("introClose").addEventListener("click", function () { store.set("tjm_seen", true); intro.close(); });
+    $("replayOnboard").addEventListener("click", function () { try { intro.showModal(); } catch (e) {} });
+  }
+
+  /* ---------- 启动 ---------- */
+  var first = 0;
+  for (var k = 0; k < TOTAL; k++) { if (!answers[CASES[k].id]) { first = k; break; } }
+  renderCase(first);
+  paintGauge();
+  window.addEventListener("resize", function () {
+    if ($("shareWrap").classList.contains("on")) drawShare();
+  });
+})();
+</script>
+</body>
+</html>
